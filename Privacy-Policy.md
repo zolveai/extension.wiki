@@ -60,8 +60,8 @@ We may update this Privacy Policy periodically to reflect changes in our practic
 
 If you have any questions or concerns about this Privacy Policy or our data practices, please contact us at:
 
-- Email: privacy@zolve-agent.example.com
-- Website: https://zolve-agent.example.com/privacy
+- Email: gitnasr@proton.me
+
 
 ## Compliance with Chrome Web Store Policies
 
